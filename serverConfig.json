@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"mcp-file-merger\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/mcp-file-merger\"],\"values\":{}}}}"
+}
